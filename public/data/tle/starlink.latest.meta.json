@@ -1,9 +1,9 @@
 {
   "source": "celestrak",
   "group": "starlink",
-  "fetched_at_utc": "2026-12-04T03:07:37.601Z",
-  "sat_count": 10572,
-  "tle_lines": 31716,
-  "sha256_gz": "22a5826fbe71ce3d8fec0245f73a98bc92a5d1906bd49c68f0e6e68f75a19b1e",
+  "fetched_at_utc": "2026-12-05T10:39:00.278Z",
+  "sat_count": 10571,
+  "tle_lines": 31713,
+  "sha256_gz": "8ba1d474ddec2fd0f02724b0838abe2c187981e1f95b227631b87cc5591a5b7f",
   "schema_version": 1
 }
